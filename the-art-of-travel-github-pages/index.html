@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Art of Travel — Explore India</title>
+    <script>
+      // Restore deep links from GitHub Pages' static 404 handler before the router starts.
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var target = params.get('__pages_path');
+        var base = '%BASE_URL%';
+        if (target && target.startsWith(base) && !target.startsWith('//') && !target.includes('\\')) {
+          window.history.replaceState(null, '', target);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
